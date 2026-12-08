@@ -8,4 +8,14 @@ upcoming: true
 draft: false
 cover:
   image: "images/covers/re3rd-life-work.jpg"
+tracks:
+  - title: "目覚まし時計"
+  - title: "Discovery"
+  - title: "生の血"
+  - title: "ブランチ・タイム・ソング"
+  - title: "かくれんぼ"
+  - title: "ターミナル"
+  - title: "HARD WORK"
+  - title: "宝石"
+  - title: "スリープタイマー"
 ---
