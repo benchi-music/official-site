@@ -11,7 +11,7 @@ theme = 'PaperMod'
 [params]
   env = "production"
   mainSections = ["blog"]
-  description = "音楽グループの公式サイト"
+  description = "懐かしさと新しさが同居した音楽「J-POPS」。音楽グループ「ベンチ」の公式サイトです。"
   author = "ベンチ"
   images = ["images/logo.png"]
   ShowReadingTime = false
