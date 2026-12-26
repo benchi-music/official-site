@@ -9,6 +9,7 @@ cover:
   image: "images/covers/re3rd-life-work.jpg"
 tracks:
   - title: "目覚まし時計"
+    production_post: "mezamashi-dokei"
     lyrics_post: "mezamashi-dokei-lyrics"
   - title: "Discovery"
   - title: "生の血"
