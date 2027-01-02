@@ -12,6 +12,7 @@ tracks:
     production_post: "mezamashi-dokei"
     lyrics_post: "mezamashi-dokei-lyrics"
   - title: "Discovery"
+    lyrics_post: "discovery-lyrics"
   - title: "生の血"
   - title: "ブランチ・タイム・ソング"
   - title: "かくれんぼ"
